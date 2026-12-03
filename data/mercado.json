@@ -2767,6 +2767,63 @@
       "origem": "CEAGESP",
       "valor_minimo": 2.64,
       "valor_maximo": 3.0
+    },
+    {
+      "id": "ceagesp-15-a-18-dz-2026-12-02",
+      "mercado": "ceagesp-15-a-18-dz",
+      "inicio": "2026-12-02",
+      "fim": "2026-12-02",
+      "periodo": "02/12/2026",
+      "frequencia": "diária",
+      "valor": 5.32,
+      "peso_kg": 1,
+      "unidade": "R$/kg",
+      "publicacao": "2026-12-02",
+      "fonte": "https://ceagesp.gov.br/cotacoes/",
+      "classificacao": "15 A 18 DZ",
+      "central": "ceagesp",
+      "tipo_preco": "mais comum",
+      "origem": "CEAGESP",
+      "valor_minimo": 5.02,
+      "valor_maximo": 5.64
+    },
+    {
+      "id": "ceagesp-21-a-27-dz-2026-12-02",
+      "mercado": "ceagesp-21-a-27-dz",
+      "inicio": "2026-12-02",
+      "fim": "2026-12-02",
+      "periodo": "02/12/2026",
+      "frequencia": "diária",
+      "valor": 3.99,
+      "peso_kg": 1,
+      "unidade": "R$/kg",
+      "publicacao": "2026-12-02",
+      "fonte": "https://ceagesp.gov.br/cotacoes/",
+      "classificacao": "21 A 27 DZ",
+      "central": "ceagesp",
+      "tipo_preco": "mais comum",
+      "origem": "CEAGESP",
+      "valor_minimo": 3.67,
+      "valor_maximo": 4.29
+    },
+    {
+      "id": "ceagesp-acima-de-31-dz-2026-12-02",
+      "mercado": "ceagesp-acima-de-31-dz",
+      "inicio": "2026-12-02",
+      "fim": "2026-12-02",
+      "periodo": "02/12/2026",
+      "frequencia": "diária",
+      "valor": 2.26,
+      "peso_kg": 1,
+      "unidade": "R$/kg",
+      "publicacao": "2026-12-02",
+      "fonte": "https://ceagesp.gov.br/cotacoes/",
+      "classificacao": "ACIMA DE 31 DZ",
+      "central": "ceagesp",
+      "tipo_preco": "mais comum",
+      "origem": "CEAGESP",
+      "valor_minimo": 1.99,
+      "valor_maximo": 2.56
     }
   ],
   "volumes": {
@@ -2798,14 +2855,14 @@
   "atualizacoes": {
     "ceagesp": {
       "status": "ok",
-      "verificado_em": "2026-12-02T17:33:43.768921+00:00",
-      "ultima_cotacao": "2026-11-30"
+      "verificado_em": "2026-12-03T21:36:11.412800+00:00",
+      "ultima_cotacao": "2026-12-02"
     },
     "campinas": {
       "status": "erro",
       "verificado_em": "2026-11-12T03:08:35.390248+00:00",
       "ultima_cotacao": "2026-11-11",
-      "tentativa_em": "2026-12-02T17:34:02.863721+00:00",
+      "tentativa_em": "2026-12-03T21:36:30.332394+00:00",
       "mensagem": "Consulta indisponível; mantido o último registro válido."
     }
   }
