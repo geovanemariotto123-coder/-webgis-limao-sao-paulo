@@ -2889,7 +2889,7 @@
       "fim": "2026-12-07",
       "periodo": "07/12/2026",
       "frequencia": "diária",
-      "valor": 5.14,
+      "valor": 4.69,
       "peso_kg": 1,
       "unidade": "R$/kg",
       "publicacao": "2026-12-07",
@@ -2898,8 +2898,8 @@
       "central": "ceagesp",
       "tipo_preco": "mais comum",
       "origem": "CEAGESP",
-      "valor_minimo": 4.88,
-      "valor_maximo": 5.39
+      "valor_minimo": 4.36,
+      "valor_maximo": 5.01
     },
     {
       "id": "ceagesp-21-a-27-dz-2026-12-07",
@@ -2908,7 +2908,7 @@
       "fim": "2026-12-07",
       "periodo": "07/12/2026",
       "frequencia": "diária",
-      "valor": 3.74,
+      "valor": 3.37,
       "peso_kg": 1,
       "unidade": "R$/kg",
       "publicacao": "2026-12-07",
@@ -2917,8 +2917,8 @@
       "central": "ceagesp",
       "tipo_preco": "mais comum",
       "origem": "CEAGESP",
-      "valor_minimo": 3.5,
-      "valor_maximo": 4.0
+      "valor_minimo": 3.07,
+      "valor_maximo": 3.67
     },
     {
       "id": "ceagesp-acima-de-31-dz-2026-12-07",
@@ -2927,7 +2927,7 @@
       "fim": "2026-12-07",
       "periodo": "07/12/2026",
       "frequencia": "diária",
-      "valor": 2.07,
+      "valor": 1.91,
       "peso_kg": 1,
       "unidade": "R$/kg",
       "publicacao": "2026-12-07",
@@ -2936,8 +2936,8 @@
       "central": "ceagesp",
       "tipo_preco": "mais comum",
       "origem": "CEAGESP",
-      "valor_minimo": 1.86,
-      "valor_maximo": 2.32
+      "valor_minimo": 1.65,
+      "valor_maximo": 2.16
     }
   ],
   "volumes": {
@@ -2969,14 +2969,14 @@
   "atualizacoes": {
     "ceagesp": {
       "status": "ok",
-      "verificado_em": "2026-12-08T07:45:43.604778+00:00",
+      "verificado_em": "2026-12-09T06:48:58.330805+00:00",
       "ultima_cotacao": "2026-12-07"
     },
     "campinas": {
       "status": "erro",
       "verificado_em": "2026-11-12T03:08:35.390248+00:00",
       "ultima_cotacao": "2026-11-11",
-      "tentativa_em": "2026-12-08T07:46:02.345141+00:00",
+      "tentativa_em": "2026-12-09T06:49:17.534173+00:00",
       "mensagem": "Consulta indisponível; mantido o último registro válido."
     }
   }
