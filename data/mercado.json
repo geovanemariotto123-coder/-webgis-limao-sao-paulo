@@ -3026,14 +3026,14 @@
   "atualizacoes": {
     "ceagesp": {
       "status": "ok",
-      "verificado_em": "2026-12-10T10:29:37.715363+00:00",
+      "verificado_em": "2026-12-11T11:36:56.089369+00:00",
       "ultima_cotacao": "2026-12-09"
     },
     "campinas": {
       "status": "erro",
       "verificado_em": "2026-11-12T03:08:35.390248+00:00",
       "ultima_cotacao": "2026-11-11",
-      "tentativa_em": "2026-12-10T10:29:56.703428+00:00",
+      "tentativa_em": "2026-12-11T11:37:15.158353+00:00",
       "mensagem": "Consulta indisponível; mantido o último registro válido."
     }
   }
