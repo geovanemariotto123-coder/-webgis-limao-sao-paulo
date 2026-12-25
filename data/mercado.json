@@ -3368,14 +3368,14 @@
   "atualizacoes": {
     "ceagesp": {
       "status": "ok",
-      "verificado_em": "2026-12-24T02:44:24.283618+00:00",
+      "verificado_em": "2026-12-25T02:38:51.307793+00:00",
       "ultima_cotacao": "2026-12-23"
     },
     "campinas": {
       "status": "erro",
       "verificado_em": "2026-11-12T03:08:35.390248+00:00",
       "ultima_cotacao": "2026-11-11",
-      "tentativa_em": "2026-12-24T02:44:43.375882+00:00",
+      "tentativa_em": "2026-12-25T02:39:10.148703+00:00",
       "mensagem": "Consulta indisponível; mantido o último registro válido."
     }
   }
